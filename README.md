@@ -69,6 +69,8 @@ I recommend GitHub Pages over Netlify here. It's free with no usage meter, it se
    - Click **Save**.
 7. Wait a minute and refresh that page. It shows **"Your site is live at https://YOUR-USERNAME.github.io/plates/"**. HTTPS is automatic.
 
+**This is already done:** the app is live at <https://braeden8888.github.io/plates/>.
+
 ### Or with git (PowerShell)
 
 Create the empty repository as in steps 1–2 above, then run:
@@ -167,6 +169,11 @@ This runs the same suite in WebKit, Safari's engine. Playwright's Windows build 
 node tests/live.mjs
 ```
 This calls the real Open Food Facts and USDA APIs from a browser page, to check that they still answer and that the response formats still match.
+
+```powershell
+node tests/check-deploy.mjs https://braeden8888.github.io/plates/
+```
+This checks the deployed site: files served over HTTPS with the right types, the service worker installs, and the app opens with the network off. Add `webkit` at the end to run it in WebKit.
 
 `npm run icons` regenerates every icon and launch image from `tools/make-icons.mjs`.
 
