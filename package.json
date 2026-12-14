@@ -1,0 +1,15 @@
+{
+  "name": "fitness-tracker-dev",
+  "private": true,
+  "description": "Dev tooling only (tests, icon generation, vendored decoder). The deployable app is the docs/ folder.",
+  "type": "module",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "icons": "node tools/make-icons.mjs",
+    "test": "node tests/unit.mjs && node tests/e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "zxing-wasm": "^3.1.9"
+  }
+}
